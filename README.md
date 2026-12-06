@@ -68,12 +68,12 @@ Interested in creating technology that combines functionality, thoughtful design
 
 <p align="center">
   <a href="https://github.com/gloomhush">
-    <img src="https://streak-stats.demolab.com?user=gloomhush&background=0b0b0e&border=1c1530&stroke=2a2140&ring=8b5cf6&fire=a78bfa&currStreakNum=ece8f7&sideNums=ece8f7&currStreakLabel=c4b5fd&sideLabels=9a94a8&dates=6b6578&hide_border=false&border_radius=6" alt="GitHub contribution streak for gloomhush" width="100%" />
+    <img src="https://streak-stats.demolab.com?user=gloomhush&background=0b0b0e&border=1c1530&stroke=2a2140&ring=8b5cf6&fire=a78bfa&currStreakNum=ece8f7&sideNums=ece8f7&currStreakLabel=c4b5fd&sideLabels=9a94a8&dates=6b6578&hide_border=false&border_radius=6" alt="GitHub contribution streak for gloomhush" width="600" />
   </a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1530,45:121017,100:0b0b0e&height=90&section=footer&text=BUILDING%20BEYOND%20THE%20ORDINARY&fontSize=18&fontColor=c4b5fd&fontAlignY=50" alt="BUILDING BEYOND THE ORDINARY" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1530,45:121017,100:0b0b0e&height=120&section=footer&text=BUILDING%20BEYOND%20THE%20ORDINARY&fontSize=30&fontColor=c4b5fd&fontAlignY=50" alt="BUILDING BEYOND THE ORDINARY" width="100%" />
 </p>
