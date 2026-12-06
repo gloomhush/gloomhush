@@ -3,16 +3,14 @@
 </p>
 
 <p align="center">
-  <b>FULL-STACK DEVELOPMENT &nbsp;·&nbsp; SYSTEM ARCHITECTURE &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; UI/UX</b>
-  <br />
-  <sub><i>“Tudo tende ao inevitável. E o inevitável raramente é gentil.”</i></sub>
+  <i>“Tudo tende ao inevitável. E o inevitável raramente é gentil.”</i>
 </p>
 
 <br />
 
 ### About
 
-Building systems, engineering ideas and turning complexity into solutions. Focused on software development, system architecture, automation and digital experiences. Interested in creating technology that combines functionality, thoughtful design and reliable engineering.
+Building systems and turning complexity into solutions. Focused on software development, system architecture and automation, with an emphasis on thoughtful design and reliable engineering.
 
 <br />
 
@@ -48,15 +46,21 @@ Building systems, engineering ideas and turning complexity into solutions. Focus
   <tr>
     <td width="50%" valign="top">
       <img src="assets/rule.svg" alt="" width="400" height="2" />
-      <h4>Delka Core</h4>
+      <br />
+      <b>Delka Core</b>
+      <br />
       Integrated management and operational platform.
       <br />
       <sub>Private project</sub>
     </td>
     <td width="50%" valign="top">
       <img src="assets/rule.svg" alt="" width="400" height="2" />
-      <h4>Other Projects</h4>
+      <br />
+      <b>Other Projects</b>
+      <br />
       Selected experiments, tools and development work.
+      <br />
+      <sub>Public repositories</sub>
     </td>
   </tr>
 </table>
@@ -66,5 +70,14 @@ Building systems, engineering ideas and turning complexity into solutions. Focus
 ### GitHub Activity
 
 <a href="https://github.com/gloomhush">
-  <img src="https://streak-stats.demolab.com?user=gloomhush&background=0D0D0F&border=27272A&stroke=27272A&ring=F4F4F5&fire=A1A1AA&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=F4F4F5&sideLabels=A1A1AA&dates=71717A&hide_border=false&border_radius=8" alt="GitHub contribution streak for gloomhush" width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://streak-stats.demolab.com?user=gloomhush&card_width=495&card_height=170&background=0D0D0F&border=27272A&stroke=27272A&ring=52525B&fire=71717A&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=E4E4E7&sideLabels=A1A1AA&dates=71717A&hide_border=false&border_radius=8" />
+    <img src="https://streak-stats.demolab.com?user=gloomhush&card_width=830&card_height=170&background=0D0D0F&border=27272A&stroke=27272A&ring=52525B&fire=71717A&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=E4E4E7&sideLabels=A1A1AA&dates=71717A&hide_border=false&border_radius=8" alt="GitHub contribution streak for gloomhush" width="100%" />
+  </picture>
 </a>
+
+<br />
+
+### Contact
+
+<img src="assets/discord.svg" alt="Discord: gloomhush" height="36" />
