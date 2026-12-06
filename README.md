@@ -5,7 +5,7 @@
 <p align="center">
   <b>FULL-STACK DEVELOPMENT &nbsp;·&nbsp; SYSTEM ARCHITECTURE &nbsp;·&nbsp; AUTOMATION &nbsp;·&nbsp; UI/UX</b>
   <br />
-  <sub>SOFTWARE DEVELOPMENT &nbsp;·&nbsp; SYSTEM ARCHITECTURE &nbsp;·&nbsp; DIGITAL ENGINEERING</sub>
+  <sub><i>“Tudo tende ao inevitável. E o inevitável raramente é gentil.”</i></sub>
 </p>
 
 <br />
