@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0b0e,55:121017,100:1c1530&height=200&section=header&text=GLOOMHUSH&fontSize=68&fontColor=ece8f7&fontAlignY=52&animation=fadeIn" alt="GLOOMHUSH" width="100%" />
+  <img src="assets/banner.png" alt="gloomhush" width="100%" />
 </p>
 
 <p align="center">
@@ -12,32 +12,33 @@
 
 ### About
 
-Building systems, engineering ideas and turning complexity into solutions.
-Focused on software development, system architecture, automation and digital experiences.
-Interested in creating technology that combines functionality, thoughtful design and reliable engineering.
+Building systems, engineering ideas and turning complexity into solutions. Focused on software development, system architecture, automation and digital experiences. Interested in creating technology that combines functionality, thoughtful design and reliable engineering.
 
 <br />
 
 ### Technologies
 
-<table>
-  <tr>
-    <td width="150"><sub><b>LANGUAGES</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Python, JavaScript, TypeScript" height="40" /></td>
-  </tr>
-  <tr>
-    <td width="150"><sub><b>FRAMEWORKS</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=django,nextjs,react&theme=dark" alt="Django, Next.js, React" height="40" /></td>
-  </tr>
-  <tr>
-    <td width="150"><sub><b>DATA</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" alt="PostgreSQL, Supabase" height="40" /></td>
-  </tr>
-  <tr>
-    <td width="150"><sub><b>TOOLING</b></sub></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,git&theme=dark" alt="Docker, Git" height="40" /></td>
-  </tr>
-</table>
+<sub>Languages</sub>
+<br />
+<img src="assets/tech/python.svg" alt="Python" height="36" />
+<img src="assets/tech/javascript.svg" alt="JavaScript" height="36" />
+<img src="assets/tech/typescript.svg" alt="TypeScript" height="36" />
+
+<sub>Frameworks</sub>
+<br />
+<img src="assets/tech/django.svg" alt="Django" height="36" />
+<img src="assets/tech/nextdotjs.svg" alt="Next.js" height="36" />
+<img src="assets/tech/react.svg" alt="React" height="36" />
+
+<sub>Data</sub>
+<br />
+<img src="assets/tech/postgresql.svg" alt="PostgreSQL" height="36" />
+<img src="assets/tech/supabase.svg" alt="Supabase" height="36" />
+
+<sub>Tooling</sub>
+<br />
+<img src="assets/tech/docker.svg" alt="Docker" height="36" />
+<img src="assets/tech/git.svg" alt="Git" height="36" />
 
 <br />
 
@@ -45,19 +46,17 @@ Interested in creating technology that combines functionality, thoughtful design
 
 <table>
   <tr>
-    <td>
-      <b>Delka Core</b>
+    <td width="50%" valign="top">
+      <img src="assets/rule.svg" alt="" width="400" height="2" />
+      <h4>Delka Core</h4>
+      Integrated management and operational platform.
       <br />
-      <sub>Integrated management and operational platform.</sub>
-      <br />
-      <sub><code>Private project</code></sub>
+      <sub>Private project</sub>
     </td>
-  </tr>
-  <tr>
-    <td>
-      <b><a href="https://github.com/gloomhush?tab=repositories">Other Projects</a></b>
-      <br />
-      <sub>Selected experiments, tools and development work.</sub>
+    <td width="50%" valign="top">
+      <img src="assets/rule.svg" alt="" width="400" height="2" />
+      <h4>Other Projects</h4>
+      Selected experiments, tools and development work.
     </td>
   </tr>
 </table>
@@ -66,14 +65,6 @@ Interested in creating technology that combines functionality, thoughtful design
 
 ### GitHub Activity
 
-<p align="center">
-  <a href="https://github.com/gloomhush">
-    <img src="https://streak-stats.demolab.com?user=gloomhush&background=0b0b0e&border=1c1530&stroke=2a2140&ring=8b5cf6&fire=a78bfa&currStreakNum=ece8f7&sideNums=ece8f7&currStreakLabel=c4b5fd&sideLabels=9a94a8&dates=6b6578&hide_border=false&border_radius=6" alt="GitHub contribution streak for gloomhush" width="600" />
-  </a>
-</p>
-
-<br />
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1c1530,45:121017,100:0b0b0e&height=120&section=footer&text=BUILDING%20BEYOND%20THE%20ORDINARY&fontSize=30&fontColor=c4b5fd&fontAlignY=50" alt="BUILDING BEYOND THE ORDINARY" width="100%" />
-</p>
+<a href="https://github.com/gloomhush">
+  <img src="https://streak-stats.demolab.com?user=gloomhush&background=0D0D0F&border=27272A&stroke=27272A&ring=F4F4F5&fire=A1A1AA&currStreakNum=F4F4F5&sideNums=F4F4F5&currStreakLabel=F4F4F5&sideLabels=A1A1AA&dates=71717A&hide_border=false&border_radius=8" alt="GitHub contribution streak for gloomhush" width="100%" />
+</a>
