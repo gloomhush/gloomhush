@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <i>“Tudo tende ao inevitável. E o inevitável raramente é gentil.”</i>
+  <i>“The piercing radiant moon, the storm of thoughts — dreams are made winding through my head.”</i>
 </p>
 
 <br />
